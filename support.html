@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapCal - Support / サポート</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #000000;
+            color: #FFFFFF;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        header .tagline {
+            font-size: 15px;
+            color: #AAAAAA;
+            margin-bottom: 4px;
+        }
+
+        header .subtitle {
+            font-size: 18px;
+            color: #CCCCCC;
+            margin-top: 16px;
+        }
+
+        .section {
+            margin-bottom: 48px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333333;
+        }
+
+        .faq-item {
+            margin-bottom: 24px;
+        }
+
+        .faq-question {
+            font-size: 16px;
+            font-weight: 600;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .faq-question::before {
+            content: "Q.";
+            color: #4CD964;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .faq-answer {
+            font-size: 15px;
+            color: #CCCCCC;
+            padding-left: 28px;
+            line-height: 1.8;
+        }
+
+        .divider {
+            border: none;
+            border-top: 2px solid #333333;
+            margin: 56px 0;
+        }
+
+        .contact-box {
+            background-color: #111111;
+            border: 1px solid #333333;
+            border-radius: 12px;
+            padding: 32px;
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: #CCCCCC;
+            margin-bottom: 16px;
+            font-size: 15px;
+        }
+
+        .contact-link {
+            display: inline-block;
+            background-color: #4CD964;
+            color: #000000;
+            text-decoration: none;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: opacity 0.2s;
+        }
+
+        .contact-link:hover {
+            opacity: 0.85;
+        }
+
+        .app-info {
+            text-align: center;
+            color: #666666;
+            font-size: 13px;
+            margin-top: 48px;
+            line-height: 2;
+        }
+
+        .app-info span {
+            display: block;
+        }
+
+        .lang-label {
+            display: inline-block;
+            font-size: 12px;
+            color: #999999;
+            border: 1px solid #444444;
+            border-radius: 4px;
+            padding: 2px 10px;
+            margin-bottom: 24px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 32px 16px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            .section-title {
+                font-size: 20px;
+            }
+
+            .contact-box {
+                padding: 24px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>SnapCal</h1>
+            <div class="tagline">撮るだけダイエット / Snap. Track. Thrive.</div>
+            <div class="subtitle">サポート / Support</div>
+        </header>
+
+        <!-- ===================== Japanese ===================== -->
+        <span class="lang-label">日本語</span>
+
+        <div class="section">
+            <h2 class="section-title">よくあるご質問</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">AI食事分析はどのように機能しますか？</div>
+                <div class="faq-answer">
+                    食事の写真を撮影すると、AIが画像を解析し、料理の種類・食材・量を自動で推定します。推定結果をもとにカロリーや栄養素を算出し、記録に反映します。撮影時はなるべく料理全体が写るようにすると、精度が向上します。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">AIの分析精度はどの程度ですか？</div>
+                <div class="faq-answer">
+                    AIによる推定値は、一般的な食事に対して高い精度を目指していますが、あくまで推定値であり正確な数値を保証するものではありません。自家製料理や特殊な食材の場合は誤差が大きくなる場合があります。分析結果は手動で編集・修正が可能です。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">サブスクリプションの管理・解約方法を教えてください。</div>
+                <div class="faq-answer">
+                    サブスクリプションはApple IDに紐付いています。管理・解約は、iPhoneの「設定」>「Apple ID」>「サブスクリプション」から SnapCal を選択して行えます。解約後も、現在の期間が終了するまでサービスをご利用いただけます。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">データのプライバシーはどのように守られていますか？</div>
+                <div class="faq-answer">
+                    お客様の食事データおよび個人情報のプライバシーを最優先に考えています。撮影された写真はAI分析のためにのみ使用され、不要になった時点で処理サーバーから削除されます。お客様の同意なく第三者にデータを共有することはありません。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Apple HealthKit との連携について教えてください。</div>
+                <div class="faq-answer">
+                    SnapCal は Apple HealthKit と連携し、記録したカロリーや栄養データをヘルスケアアプリに書き込むことができます。初回連携時にアクセス許可を求められますので、必要な項目を許可してください。設定はいつでも iPhone の「設定」>「ヘルスケア」から変更可能です。
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">アプリが正常に動作しない場合はどうすればよいですか？</div>
+                <div class="faq-answer">
+                    まず、アプリとiOSを最新バージョンにアップデートしてください。それでも問題が解決しない場合は、アプリを一度終了して再起動するか、端末を再起動してください。改善しない場合は、下記のお問い合わせ先までご連絡ください。
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">お問い合わせ</h2>
+            <div class="contact-box">
+                <p>ご不明点やご要望がございましたら、<br>お気軽にメールにてお問い合わせください。</p>
+                <a href="mailto:shunkun.app@gmail.com?subject=SnapCal%20サポート" class="contact-link">メールで問い合わせる</a>
+            </div>
+        </div>
+
+        <hr class="divider">
+
+        <!-- ===================== English ===================== -->
+        <span class="lang-label">English</span>
+
+        <div class="section">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">How does the AI food analysis work?</div>
+                <div class="faq-answer">
+                    Simply take a photo of your meal and our AI will analyze the image to identify the dish, ingredients, and portion size. It then estimates calories and nutritional information and logs it for you. For best results, make sure the entire meal is clearly visible in the photo.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How accurate is the AI analysis?</div>
+                <div class="faq-answer">
+                    Our AI aims for high accuracy with common meals, but the values provided are estimates and not guaranteed to be exact. Homemade dishes or unusual ingredients may result in less precise estimates. You can always manually edit and adjust the analysis results.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How do I manage or cancel my subscription?</div>
+                <div class="faq-answer">
+                    Subscriptions are managed through your Apple ID. Go to Settings > Apple ID > Subscriptions on your iPhone, then select SnapCal to manage or cancel. If you cancel, you will continue to have access until the end of your current billing period.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How is my data privacy protected?</div>
+                <div class="faq-answer">
+                    We take your privacy seriously. Photos you take are used solely for AI analysis and are removed from processing servers once analysis is complete. We do not share your personal data with third parties without your consent.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How does Apple HealthKit integration work?</div>
+                <div class="faq-answer">
+                    SnapCal can sync your calorie and nutrition data with Apple HealthKit. When you first enable the integration, you will be asked to grant access permissions. You can update these permissions at any time in Settings > Health on your iPhone.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What should I do if the app is not working properly?</div>
+                <div class="faq-answer">
+                    First, ensure both the app and iOS are updated to the latest version. If the issue persists, try force-quitting the app or restarting your device. If the problem continues, please reach out to us using the contact information below.
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-box">
+                <p>Have a question, feedback, or need help?<br>Feel free to reach out to us via email.</p>
+                <a href="mailto:shunkun.app@gmail.com?subject=SnapCal%20Support" class="contact-link">Send an Email</a>
+            </div>
+        </div>
+
+        <div class="app-info">
+            <span>SnapCal</span>
+            <span>Version 1.0</span>
+            <span>Last updated: 2026-04-06</span>
+            <span>&copy; 2026 SnapCal. All rights reserved.</span>
+        </div>
+
+    </div>
+</body>
+</html>

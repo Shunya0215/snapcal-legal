@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapCal - Privacy Policy / プライバシーポリシー</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            color: #f0f0f0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+            line-height: 1.8;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            color: #ffffff;
+            border-bottom: 1px solid #333333;
+            padding-bottom: 6px;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            color: #e0e0e0;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #cccccc;
+            font-size: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        li {
+            margin-bottom: 6px;
+            color: #cccccc;
+            font-size: 15px;
+        }
+
+        a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .app-name {
+            font-size: 14px;
+            color: #888888;
+            margin-bottom: 4px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .last-updated {
+            font-size: 13px;
+            color: #666666;
+            margin-bottom: 40px;
+        }
+
+        .divider {
+            border: none;
+            border-top: 2px solid #333333;
+            margin: 60px 0;
+        }
+
+        .lang-label {
+            display: inline-block;
+            font-size: 12px;
+            color: #888888;
+            background-color: #1a1a1a;
+            padding: 4px 12px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .section {
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 16px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ==================== Japanese ==================== -->
+
+<span class="lang-label">日本語</span>
+
+<p class="app-name">SnapCal</p>
+<h1>プライバシーポリシー</h1>
+<p class="last-updated">最終更新日: 2026年4月6日</p>
+
+<p>本プライバシーポリシーは、個人開発者 shunkun（以下「開発者」）が提供するiOSアプリ「SnapCal」（バンドルID: com.shunkun.snapcal、以下「本アプリ」）における、ユーザーの個人情報の取り扱いについて説明するものです。</p>
+
+<h2>1. 収集する情報</h2>
+
+<h3>1.1 写真データ</h3>
+<p>本アプリでは、食事のカロリーをAIで分析するために、ユーザーが撮影または選択した食事の写真を使用します。撮影された写真はデバイス上にローカル保存されます。</p>
+
+<h3>1.2 ヘルスケアデータ（HealthKit）</h3>
+<p>本アプリは、ユーザーの許可を得た上で、Apple HealthKit を通じて以下のデータを読み取ります。</p>
+<ul>
+    <li>歩数</li>
+    <li>消費カロリー</li>
+    <li>体重</li>
+</ul>
+<p>これらのデータは読み取り専用であり、本アプリからHealthKitへの書き込みは行いません。HealthKitのデータは外部サーバーに送信されることはありません。</p>
+
+<h3>1.3 個人情報（オンボーディング時）</h3>
+<p>初回設定時に、以下の情報の入力をお願いする場合があります。</p>
+<ul>
+    <li>身長</li>
+    <li>体重</li>
+    <li>年齢</li>
+    <li>性別</li>
+    <li>活動レベル</li>
+</ul>
+<p>これらの情報はデバイス上にのみ保存され、外部サーバーには送信されません。</p>
+
+<h3>1.4 AI分析データ</h3>
+<p>食事の写真は、カロリー分析のためにGoogle Gemini API に送信されます。送信されるデータは分析目的のみに使用され、開発者のサーバーには保存されません。</p>
+
+<h2>2. 情報の利用目的</h2>
+<p>収集した情報は、以下の目的でのみ使用されます。</p>
+<ul>
+    <li>食事写真のAIによるカロリー分析</li>
+    <li>日々の健康データの表示および管理</li>
+    <li>ユーザーに合わせた栄養目標の計算</li>
+    <li>アプリ内での健康管理機能の提供</li>
+</ul>
+
+<h2>3. 第三者サービス</h2>
+
+<h3>3.1 Google Gemini API</h3>
+<p>食事写真の分析にGoogle Gemini API を使用しています。写真データはGoogleのサーバーに送信され、Googleのプライバシーポリシーに従って処理されます。詳しくは <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Googleプライバシーポリシー</a> をご確認ください。</p>
+
+<h3>3.2 Apple HealthKit</h3>
+<p>HealthKit のデータはAppleのガイドラインに従って取り扱われます。HealthKit のデータは広告やマーケティング目的で使用されることはなく、第三者に提供されることもありません。</p>
+
+<h3>3.3 Apple StoreKit 2（サブスクリプション）</h3>
+<p>サブスクリプションの決済処理にはApple の StoreKit 2 を使用しています。決済に関する情報はすべてApple が管理しており、開発者がクレジットカード情報等の決済データにアクセスすることはありません。</p>
+
+<h2>4. データの保存と管理</h2>
+<ul>
+    <li>すべてのユーザーデータはデバイス上にローカル保存されます。</li>
+    <li>本アプリは独自のサーバーやデータベースを運用していません。</li>
+    <li>ユーザーアカウントの作成は不要です。</li>
+    <li>アプリを削除すると、デバイス上に保存されたすべてのデータが削除されます。</li>
+</ul>
+
+<h2>5. トラッキングと広告</h2>
+<p>本アプリは、ユーザーのトラッキングを一切行いません。広告の表示もありません。分析ツールやサードパーティのトラッキングSDKは使用していません。</p>
+
+<h2>6. 子供のプライバシー</h2>
+<p>本アプリは13歳未満の子供を対象としていません。13歳未満の子供から意図的に個人情報を収集することはありません。13歳未満のお子様の情報が収集されたことが判明した場合は、速やかに削除いたします。</p>
+
+<h2>7. プライバシーポリシーの変更</h2>
+<p>本プライバシーポリシーは、必要に応じて更新される場合があります。重要な変更がある場合は、アプリ内での通知またはこのページの更新によりお知らせいたします。変更後も本アプリを継続して利用された場合、変更後のポリシーに同意したものとみなします。</p>
+
+<h2>8. お問い合わせ</h2>
+<p>本プライバシーポリシーに関するご質問やお問い合わせは、以下のメールアドレスまでご連絡ください。</p>
+<p><a href="mailto:shunkun.app@gmail.com">shunkun.app@gmail.com</a></p>
+
+<hr class="divider">
+
+<!-- ==================== English ==================== -->
+
+<span class="lang-label">English</span>
+
+<p class="app-name">SnapCal</p>
+<h1>Privacy Policy</h1>
+<p class="last-updated">Last Updated: April 6, 2026</p>
+
+<p>This Privacy Policy describes how shunkun ("Developer"), an individual developer, handles user information in the iOS application "SnapCal" (Bundle ID: com.shunkun.snapcal, hereinafter "the App").</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Photo Data</h3>
+<p>The App uses food photos taken or selected by the user to perform AI-based calorie analysis. Photos are stored locally on the user's device only.</p>
+
+<h3>1.2 Health Data (HealthKit)</h3>
+<p>With the user's permission, the App reads the following data through Apple HealthKit:</p>
+<ul>
+    <li>Steps</li>
+    <li>Calories burned</li>
+    <li>Weight</li>
+</ul>
+<p>This data is read-only; the App does not write to HealthKit. HealthKit data is never transmitted to external servers.</p>
+
+<h3>1.3 Personal Information (Onboarding)</h3>
+<p>During initial setup, users may be asked to provide the following information:</p>
+<ul>
+    <li>Height</li>
+    <li>Weight</li>
+    <li>Age</li>
+    <li>Gender</li>
+    <li>Activity level</li>
+</ul>
+<p>This information is stored only on the device and is never sent to external servers.</p>
+
+<h3>1.4 AI Analysis Data</h3>
+<p>Food photos are sent to the Google Gemini API for calorie analysis. The transmitted data is used solely for analysis purposes and is not stored on the Developer's servers.</p>
+
+<h2>2. How We Use Your Information</h2>
+<p>The collected information is used solely for the following purposes:</p>
+<ul>
+    <li>AI-powered calorie analysis of food photos</li>
+    <li>Displaying and managing daily health data</li>
+    <li>Calculating personalized nutrition goals</li>
+    <li>Providing health management features within the App</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+
+<h3>3.1 Google Gemini API</h3>
+<p>The App uses the Google Gemini API to analyze food photos. Photo data is sent to Google's servers and processed in accordance with Google's privacy policy. For more details, please refer to the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+<h3>3.2 Apple HealthKit</h3>
+<p>HealthKit data is handled in accordance with Apple's guidelines. HealthKit data is never used for advertising or marketing purposes and is never shared with third parties.</p>
+
+<h3>3.3 Apple StoreKit 2 (Subscriptions)</h3>
+<p>Subscription payment processing is handled through Apple's StoreKit 2. All payment information is managed by Apple, and the Developer does not have access to credit card details or other payment data.</p>
+
+<h2>4. Data Storage and Retention</h2>
+<ul>
+    <li>All user data is stored locally on the device.</li>
+    <li>The App does not operate its own servers or databases.</li>
+    <li>No user account creation is required.</li>
+    <li>Deleting the App will remove all locally stored data from the device.</li>
+</ul>
+
+<h2>5. Tracking and Advertising</h2>
+<p>The App does not track users in any way. There are no advertisements. No analytics tools or third-party tracking SDKs are used.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>The App is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that personal information has been collected from a child under 13, we will take steps to delete such information promptly.</p>
+
+<h2>7. Changes to This Privacy Policy</h2>
+<p>This Privacy Policy may be updated from time to time. If significant changes are made, users will be notified through in-app notifications or updates to this page. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+<h2>8. Contact Us</h2>
+<p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+<p><a href="mailto:shunkun.app@gmail.com">shunkun.app@gmail.com</a></p>
+
+<br><br>
+
+</body>
+</html>
